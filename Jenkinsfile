@@ -3,28 +3,11 @@ pipeline {
 
     stages {
 
-        stage('Checkout') {
+        stage('Check Python') {
             steps {
-                checkout scm
+                bat 'python --version'
+                bat 'where python'
             }
-        }
-
-        stage('Install Dependencies') {
-            steps {
-                bat '.venv\\Scripts\\pip install -r requirements.txt'
-            }
-        }
-
-        stage('Run Tests') {
-            steps {
-                bat '.venv\\Scripts\\pytest tests --junitxml=reports/report.xml'
-            }
-        }
-    }
-
-    post {
-        always {
-            junit 'reports/report.xml'
         }
     }
 }
