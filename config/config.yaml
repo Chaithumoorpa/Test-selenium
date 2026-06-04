@@ -1,0 +1,24 @@
+# ─────────────────────────────────────────────
+#  Framework Configuration
+# ─────────────────────────────────────────────
+
+base_url: "https://the-internet.herokuapp.com"
+
+browser: "chrome"           # Options: chrome | firefox | edge
+
+implicit_wait: 10           # seconds
+explicit_wait: 15           # seconds
+
+headless: false             # Set true for CI/CD pipelines
+
+credentials:
+  valid_user:
+    username: "tomsmith"
+    password: "SuperSecretPassword!"
+  invalid_user:
+    username: "wronguser"
+    password: "wrongpassword"
+
+report:
+  title: "AutomationSuite — Interview Prep"
+  output_dir: "reports"

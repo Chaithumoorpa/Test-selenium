@@ -1,0 +1,22 @@
+{
+  "login_test_cases": [
+    {
+      "description": "Valid credentials - should succeed",
+      "username": "tomsmith",
+      "password": "SuperSecretPassword!",
+      "expected": "success"
+    },
+    {
+      "description": "Wrong password - should fail",
+      "username": "tomsmith",
+      "password": "wrongpassword",
+      "expected": "failure"
+    },
+    {
+      "description": "Wrong username - should fail",
+      "username": "baduser",
+      "password": "SuperSecretPassword!",
+      "expected": "failure"
+    }
+  ]
+}
